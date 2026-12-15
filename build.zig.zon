@@ -1,8 +1,8 @@
 .{
     .name = .libmp3lame,
-    .version = "3.100.1-7",
+    .version = "4.0.0+3.100.0",
     .fingerprint = 0x98f397921725bceb,
-    .minimum_zig_version = "0.17.0-dev.1555+32ed280a9",
+    .minimum_zig_version = "0.18.0-dev.1826+b9bd1ca0b",
     .paths = .{
         "COPYING",
         "LICENSE",

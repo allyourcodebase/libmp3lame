@@ -17,7 +17,7 @@ pub fn build(b: *std.Build) void {
     });
 
     const config_header = b.addConfigHeader(.{
-        .style = .{ .autoconf_undef = b.path("config.h.in") },
+        .style = .{ .autoconf_header = b.path("config.h.in") },
     }, .{
         .ABORTFP = null,
         .AC_APPLE_UNIVERSAL_BUILD = null,
